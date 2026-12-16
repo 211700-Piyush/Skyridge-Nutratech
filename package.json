@@ -1,0 +1,11 @@
+{
+  "name": "skyridge-frontend-only",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "install:client": "npm install --prefix client",
+    "dev": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "preview": "npm run preview --prefix client"
+  }
+}
