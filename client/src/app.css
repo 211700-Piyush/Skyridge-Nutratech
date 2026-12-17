@@ -140,7 +140,7 @@ body,.homepage,.store-shell{background:var(--bg)!important;color:var(--ink)!impo
 @media(prefers-reduced-motion:reduce){.testimonial-track{transition:none}.testimonial-pagination button{transition:none}}
 
 
-/* Footer social links: outlined at rest, warm orange hover/focus treatment. */
+/* Footer social links: orange by default, white icons; logo-blue icons on hover. */
 .footer .socials{
   display:flex;
   align-items:center;
@@ -152,37 +152,35 @@ body,.homepage,.store-shell{background:var(--bg)!important;color:var(--ink)!impo
   width:46px;
   height:46px;
   min-width:46px;
-  border:1px solid rgba(224,235,226,.72);
+  border:1px solid #f16b43 !important;
   border-radius:50%;
   display:grid;
   place-items:center;
-  color:#26352c;
-  background:transparent;
+  color:#ffffff !important;
+  background:#f16b43 !important;
   transition:background-color .22s ease,border-color .22s ease,color .22s ease,transform .22s ease,box-shadow .22s ease;
-}
-.footer .socials .social-link:not(:hover):not(:focus-visible){
-  background:transparent;
-  border-color:rgba(224,235,226,.72);
-  color:#26352c;
   box-shadow:none;
-  transform:none;
-}
-/* Facebook is highlighted in the default footer state, matching the reference. */
-.footer .socials .social-facebook:not(:hover):not(:focus-visible){
-  background:#f16b43;
-  border-color:#f16b43;
-  color:#17231c;
 }
 .footer .socials .social-link svg{
   width:18px;
   height:18px;
   stroke-width:1.8;
+  color:currentColor;
 }
-.footer .socials .social-link:hover,
-.footer .socials .social-link:focus-visible{
-  background:#f16b43;
-  border-color:#f16b43;
-  color:#17231c;
+/* Keep the orange fill; only change the icon to the deep blue used in the SKYRIDGE logo. */
+.footer .socials .social-facebook:hover,
+.footer .socials .social-instagram:hover,
+.footer .socials .social-linkedin:hover,
+.footer .socials .social-youtube:hover,
+.footer .socials .social-whatsapp:hover,
+.footer .socials .social-facebook:focus-visible,
+.footer .socials .social-instagram:focus-visible,
+.footer .socials .social-linkedin:focus-visible,
+.footer .socials .social-youtube:focus-visible,
+.footer .socials .social-whatsapp:focus-visible{
+  background:#f16b43 !important;
+  border-color:#f16b43 !important;
+  color:#142b8c !important;
   transform:translateY(-3px);
   box-shadow:0 7px 18px rgba(241,107,67,.22);
 }
