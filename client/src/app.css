@@ -76,3 +76,59 @@ body,.homepage,.store-shell{background:var(--bg)!important;color:var(--ink)!impo
 .read-aloud-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0 8px;padding:14px 0;border-top:1px solid var(--line,rgba(255,255,255,.12))}
 .read-aloud-row .btn{display:inline-flex;align-items:center;gap:9px}
 .read-aloud-row small{opacity:.72;font-size:12px}
+
+
+/* SECOND WAVE UPDATES — certification logos, reviews, assurances and social links */
+.certification-strip{background:#fff;color:#26352c;padding:38px 0 42px;border-bottom:1px solid #e9eee8}
+.certification-heading{text-align:center;margin:0 auto 22px}
+.certification-heading h2{font-size:clamp(21px,2.5vw,30px);letter-spacing:-.04em;margin:8px 0 0;color:#26352c}
+.certification-art{background:#fff;border:1px solid #edf0eb;border-radius:14px;padding:15px 22px;box-shadow:0 12px 35px rgba(25,50,34,.06);display:flex;align-items:center;justify-content:center;min-height:112px}
+.certification-art img{display:block;width:100%;max-height:105px;object-fit:contain}
+.testimonials-section{background:var(--surface2);overflow:hidden}
+.testimonials-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:28px}
+.testimonials-head h2{font-size:clamp(30px,4vw,46px);line-height:1.12;letter-spacing:-.055em;margin:12px 0}
+.testimonials-head h2 em{font-style:normal;color:var(--orange)}
+.testimonials-head p{color:var(--muted);font-size:14px;margin:0}
+.testimonial-controls{display:flex;gap:9px;flex-shrink:0}
+.testimonial-controls button{width:43px;height:43px;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);font-size:28px;line-height:1;cursor:pointer;transition:.2s}
+.testimonial-controls button:hover{background:var(--orange);border-color:var(--orange);color:#fff}
+.testimonial-window{overflow:hidden;width:100%;max-width:900px;margin:0 auto}
+.testimonial-track{display:flex;transition:transform .75s cubic-bezier(.22,.75,.25,1);will-change:transform}
+.testimonial-slide{flex:0 0 100%;min-width:0;padding:5px 8px 14px}
+.testimonial-card{min-height:310px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:30px 34px;box-shadow:0 18px 45px rgba(0,0,0,.07);display:flex;flex-direction:column}
+.testimonial-card-top{display:flex;align-items:center;gap:12px}
+.review-avatar{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#e5eee4,#c9d9ca);color:#31523d;font-weight:800;font-size:17px;flex-shrink:0}
+.testimonial-card-top>div:nth-child(2){display:grid;gap:4px}
+.testimonial-card-top b{font-size:13px;color:var(--ink)}
+.testimonial-card-top small{font-size:11px;color:var(--muted)}
+.verified-review{margin-left:auto;display:flex;align-items:center;gap:5px;color:#5c8b63;font-size:11px;font-weight:700;white-space:nowrap}
+.review-stars{color:#e48a32;letter-spacing:3px;font-size:20px;margin:23px 0 5px}
+.testimonial-card h3{font-size:19px;margin:0 0 11px;color:var(--ink)}
+.testimonial-card>p{font-size:14px;line-height:1.8;color:var(--muted);margin:0 0 22px}
+.review-product{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:15px}
+.review-product span{font-size:9px;letter-spacing:.15em;color:var(--muted);font-weight:800}
+.review-product b{font-size:11px;color:var(--ink);text-align:right}
+.testimonial-pagination{display:flex;justify-content:center;gap:8px;margin-top:15px}
+.testimonial-pagination button{width:7px;height:7px;padding:0;border:0;border-radius:20px;background:#9aa79b;opacity:.45;cursor:pointer;transition:width .25s,opacity .25s}
+.testimonial-pagination button.active{width:25px;opacity:1;background:var(--orange)}
+.testimonial-note{text-align:center;font-size:10px;color:var(--muted);margin:16px 0 0}
+.assurance-section{padding:72px 0;background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.assurance-intro{text-align:center;max-width:620px;margin:0 auto 30px}
+.assurance-intro h2{font-size:clamp(27px,3.4vw,40px);letter-spacing:-.05em;margin:10px 0}
+.assurance-intro p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}
+.assurance-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.assurance-card{display:flex;align-items:flex-start;gap:13px;padding:22px 18px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.assurance-icon{width:39px;height:39px;border-radius:10px;background:var(--soft);color:#6c9875;display:grid;place-items:center;flex-shrink:0}
+.assurance-icon svg{width:19px;height:19px}
+.assurance-card b{display:block;font:700 12px Manrope,sans-serif;color:var(--ink);margin:1px 0 7px}
+.assurance-card p{font-size:11px;line-height:1.65;color:var(--muted);margin:0}
+.footer .socials{display:flex;gap:9px;margin-top:19px}
+.footer .socials a{width:36px;height:36px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--ink);transition:.2s}
+.footer .socials a:hover{background:var(--orange);border-color:var(--orange);color:#fff;transform:translateY(-2px)}
+.footer .socials svg{width:16px;height:16px}
+.floating-help{position:fixed;z-index:120;right:22px;bottom:22px;display:flex;align-items:center;gap:9px;background:#20b968;color:#fff!important;padding:13px 18px;border-radius:999px;box-shadow:0 10px 28px rgba(19,137,75,.3);font-size:12px;font-weight:800;letter-spacing:.01em;transition:transform .2s,box-shadow .2s}
+.floating-help:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(19,137,75,.38)}
+.floating-help svg{width:19px;height:19px}
+@media(max-width:900px){.assurance-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.certification-art{padding:12px}.certification-art img{max-height:88px}}
+@media(max-width:600px){.certification-strip{padding:28px 0}.certification-heading{margin-bottom:16px}.certification-art{min-height:74px;padding:8px;border-radius:9px}.certification-art img{max-height:65px}.testimonials-head{align-items:flex-start}.testimonials-head h2{font-size:30px}.testimonial-controls button{width:36px;height:36px;font-size:24px}.testimonial-card{padding:22px 19px;min-height:390px}.testimonial-card>p{font-size:13px;line-height:1.72}.testimonial-card-top{align-items:flex-start}.verified-review{font-size:0}.verified-review svg{width:18px;height:18px}.review-product{align-items:flex-start;flex-direction:column;gap:5px}.review-product b{text-align:left}.assurance-section{padding:52px 0}.assurance-grid{grid-template-columns:1fr;gap:10px}.assurance-card{padding:17px}.floating-help{right:14px;bottom:14px;padding:12px 14px}.floating-help span{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.testimonial-track{transition:none}.testimonial-pagination button{transition:none}}
